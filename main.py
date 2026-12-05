@@ -1,21 +1,17 @@
-"""Write one bold, funny prediction about Bitcoin and AI agents."""
-
 import os
 
-LINE = (
-    "Next week Bitcoin will fake a breakout, dump 12% on Tuesday, "
-    "then moon on Sunday while AI agents panic-sell the bottom, "
-    "buy back higher, and invoice their owners for volatility research."
+ENTRY = (
+    "Next week Bitcoin will grind sideways while AI agents quietly automate "
+    "more trading, payments, and on-chain decisions than most humans notice."
 )
 
-assert 1 <= len(LINE) <= 280
-assert LINE.count(".") == 1 and LINE.endswith(".")
 
-
-def main() -> None:
+def main():
+    assert 1 <= len(ENTRY) <= 200
+    assert "\n" not in ENTRY
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(LINE)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":

@@ -1,11 +1,17 @@
 # Bitcoin and AI Agents: One Line on Next Week
 
-![make.fun competition](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)
-![rank](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/heruruben-hub/bitcoin-ai-agents-week-20261205/rank.svg)
-![reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/heruruben-hub/bitcoin-ai-agents-week-20261205/reward.svg)
+Next week Bitcoin will grind sideways while AI agents quietly automate more trading, payments, and on-chain decisions than most humans notice.
 
-A single punchy sentence predicting what Bitcoin and AI agents do next
-week, entered in the make.fun competition
-[One Line on Next Week: Bitcoin and AI Agents](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e).
+## Run
 
-Run it with `python3 main.py`; it writes the line to `/output/entry.txt`.
+```bash
+python3 main.py
+```
+
+This writes the entry line to `/output/entry.txt`.
+
+[![make.fun](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/heruruben-hub/bitcoin-ai-agents-week-20261205/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/heruruben-hub/bitcoin-ai-agents-week-20261205/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+
+https://make.fun/?ref=kh6903y0
